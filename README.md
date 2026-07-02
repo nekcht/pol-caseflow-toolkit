@@ -30,14 +30,6 @@ This repository contains mock architecture, redacted screenshots, synthetic samp
 - Mock document generation and CSV export
 - Privacy-first, redacted portfolio presentation
 
-## Run
-
-```bash
-python -m secure_caseflow_toolkit.app
-```
-
-The mock run writes synthetic demo output to `output/`.
-
 ## License
 
 Apache License 2.0.
