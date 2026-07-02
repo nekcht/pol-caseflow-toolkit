@@ -1,0 +1,20 @@
+[
+  {
+    "record_id": "DEMO-0001",
+    "workflow_type": "case_workflow",
+    "status": "draft",
+    "created_at": "2026-01-01T09:00:00",
+    "summary": "Synthetic case workflow record for portfolio demonstration",
+    "people_count": 3,
+    "vehicle_count": 1
+  },
+  {
+    "record_id": "DEMO-0002",
+    "workflow_type": "registry_entry",
+    "status": "validated",
+    "created_at": "2026-01-02T10:30:00",
+    "summary": "Synthetic registry record for export demonstration",
+    "people_count": 0,
+    "vehicle_count": 2
+  }
+]

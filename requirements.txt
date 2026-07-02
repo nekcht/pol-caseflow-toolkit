@@ -1,0 +1,2 @@
+# This sanitized skeleton uses only the Python standard library.
+# The original private application used additional desktop and document libraries.
